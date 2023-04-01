@@ -1,10 +1,10 @@
-# Development Pages
+# 🏗 Development Pages
 - [Changes]()
 - [Planned Features]()
 - [Upcoming Changes]()
-# Basic Pages
+# 📄 Basic Pages
 - [Commands]()
 - [Game Rules]()
-# Feature Pages
+# ⭐ Feature Pages
 - [Calendar]()
 - [Supported Mods]()
