@@ -1,4 +1,4 @@
-# Real Time Mod [1.5.0](https://www.curseforge.com/minecraft/mc-mods/real-time-mod/files/4469562)
+# Real Time Mod - [1.5.0](https://www.curseforge.com/minecraft/mc-mods/real-time-mod/files/4469562)
 ### Minecraft 1.19.2
 - Port the modification back to 1.19.2 to apply changes in release 1.4.0
 
