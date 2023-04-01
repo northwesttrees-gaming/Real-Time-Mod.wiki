@@ -1,10 +1,10 @@
 # 🏗 Development Pages
-- [Changes]()
-- [Planned Features]()
-- [Upcoming Changes]()
+- [Changes](https://github.com/northwesttrees-gaming/Real-Time-Mod/wiki/Changes)
+- [Planned Features](https://github.com/northwesttrees-gaming/Real-Time-Mod/wiki/Planned-Features)
+- [Upcoming Changes](https://github.com/northwesttrees-gaming/Real-Time-Mod/wiki/Upcoming-Changes)
 # 📄 Basic Pages
-- [Commands]()
-- [Game Rules]()
+- [Commands](https://github.com/northwesttrees-gaming/Real-Time-Mod/wiki/Commands)
+- [Game Rules](https://github.com/northwesttrees-gaming/Real-Time-Mod/wiki/Game-Rules)
 # ⭐ Feature Pages
-- [Calendar]()
-- [Supported Mods]()
+- [Calendar](https://github.com/northwesttrees-gaming/Real-Time-Mod/wiki/Calendar)
+- [Supported Mods](https://github.com/northwesttrees-gaming/Real-Time-Mod/wiki/Supported-Mods)
