@@ -28,6 +28,7 @@
 - Weather will also have support for player thirst and temperature multipliers which will be used in a future update.
 - Worlds can enable/disable weather effects, built-in weather effects will be through status effects and will apply script, overlays, and particles to entities in the desired world.
 - Worlds can enable/disable weather being everywhere, handy for worlds like the nether which are underground and would otherwise count as save areas.
+- It's now possible to disable the real-time system using commands.
 # Real Time Mod 1.7.0
 ### Minecraft 1.19.2
 - Port the modification back to 1.19.2 to apply changes in release 1.6.0
