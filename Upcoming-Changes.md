@@ -1,6 +1,5 @@
 # Real Time Mod - 1.6.0
-### Minecraft 1.18.2
-- Backport to Forge 1.18.2
+### Minecraft 1.19.2
 - Updated the seasonType command, it now uses numbers to specify what method.
   - This will allow for cross-mod support for getting the value changed.
   - 0: Will set the Astronomical Season method.
@@ -22,7 +21,7 @@
 - Weather strength has a delay timer which is randomized between 10 and 20 minutes of gameplay.
 - Weather has a duration of days.
 - There is support for setting the minimum and maximum duration values.
-- By default the range for weather duration is between 1 and 3 days but can be changed when overwritten.
+- By default, the range for weather duration is between 1 and 3 days but can be changed when overwritten.
 - Support for custom weather seasons for cross-mod support.
 - There will also be support for weather temperature bonus and wind bonus values which will be weather specific.
 - Weather will also have support for player thirst and temperature multipliers which will be used in a future update.
@@ -30,5 +29,3 @@
 - Worlds can enable/disable weather being everywhere, handy for worlds like the nether which are underground and would otherwise count as save areas.
 - It's now possible to disable the real-time system using commands.
 # Real Time Mod 1.7.0
-### Minecraft 1.19.2
-- Port the modification back to 1.19.2 to apply changes in release 1.6.0
