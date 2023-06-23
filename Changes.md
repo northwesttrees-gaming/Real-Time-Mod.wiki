@@ -1,3 +1,7 @@
+# Real Time Mod - [1.7.0](https://legacy.curseforge.com/minecraft/mc-mods/real-time-mod/files/4606121)
+### Minecraft 1.19.4
+- Port from 1.6.0 to Minecraft 1.19.4
+
 # Real Time Mod - [1.6.0](https://legacy.curseforge.com/minecraft/mc-mods/real-time-mod/files/4606077)
 ### Minecraft 1.19.2
 - Updated the seasonType command, it now uses numbers to specify what method.
